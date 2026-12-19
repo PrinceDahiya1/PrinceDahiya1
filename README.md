@@ -1,12 +1,21 @@
-# About Me:
-### Hi there, I'm Prince Dahiya 👋<br><br>I am a Computer Science Junior at Arizona State University (with a minor in Business), currently based in Tempe, Arizona. I specialize in backend architecture, data structures, and secure system design, with a strong interest in hands-on hardware and software troubleshooting. <br><br> 💻 Tech Stack & Tools<br>* **Languages:** Java, C++, Python, SQL, C<br>* **Architecture & Concepts:** MVC Pattern, Role-Based Access Control (RBAC), ACID Transactions, Finite State Machines (FSM)<br>* **Infrastructure:** MySQL, Git/GitHub, Linux, Tableau<br><br> 🚀 What I'm Up To<br>* 🎓 Studying CS and Business at the ASU Ira A. Fulton Schools of Engineering.<br>* 🛠️ Building secure, multi-role backend systems and optimizing algorithmic performance in C++.<br>* 💼 **Actively seeking Summer 2027 Software Engineering, Cloud, or Cybersecurity internships, as well as on-campus technical roles.**<br>
+# Hi there, I'm Prince Dahiya 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-dahiya) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pdahiya9384@gmail.com) 
+I am a Computer Science Junior at Arizona State University (with a minor in Business), currently based in Tempe, Arizona. I focus on backend architecture, data structures, and applied AI systems, with experience building relational databases, data analytics workflows, and FastAPI-based services.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
+### 🚀 What I'm Up To
+* 🎓 Studying Computer Science and Business at the ASU Ira A. Fulton Schools of Engineering.
+* 🛠️ Currently building **FlashCrash**, a real-time multi-agent financial trading simulator using FastAPI, WebSockets, and LLM-powered sentiment analysis.
+* 💼 **Actively seeking Summer 2027 or remote, year-round Software Engineering internships.**
+
+### 🌐 Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-dahiya) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pdahiya@asu.edu)
+
+### 💻 Tech Stack & Tools
+* **Languages:** Python, Java, SQL
+* **Frameworks & Tools:** FastAPI, Pydantic, WebSockets, MySQL, Git/GitHub, Linux, Tableau
+* **AI & Concepts:** Multi-Agent Systems, LLM Integration, NLP Sentiment Analysis, Backend Development, OOP, DSA
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011?style=for-the-badge&logo=github&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+
+### 📊 GitHub Stats
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=PrinceDahiya1&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
